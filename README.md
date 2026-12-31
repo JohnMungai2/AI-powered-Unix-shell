@@ -36,7 +36,7 @@ flowchart LR
 
     SE -->|Built-in command| BI
     SE -->|External program| PM
-    SE -->|Uses &#124; or &gt;| IPC
+    SE -->|Pipes or redirects| IPC
     SE -->|File lookup| FS
 
     IPC -.->|Connects| PM
@@ -46,3 +46,5 @@ flowchart LR
     SE -->|AI question| AI["AIAssistant.cpp<br/>(Read-only helper)"]
     AI -->|Returns answer| UI
 ```
+
+
