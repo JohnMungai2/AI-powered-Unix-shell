@@ -1,0 +1,5 @@
+/Users/johnmungai/Projects/AI-powered-Unix-shell/build/CMakeFiles/AI-powerd-Unix-shell.dir
+/Users/johnmungai/Projects/AI-powered-Unix-shell/build/CMakeFiles/edit_cache.dir
+/Users/johnmungai/Projects/AI-powered-Unix-shell/build/CMakeFiles/rebuild_cache.dir
+/Users/johnmungai/Projects/AI-powered-Unix-shell/build/CMakeFiles/AI-powerd-Unix-shell_autogen_timestamp_deps.dir
+/Users/johnmungai/Projects/AI-powered-Unix-shell/build/CMakeFiles/AI-powerd-Unix-shell_autogen.dir

@@ -1,3 +1,6 @@
+# Require CMake 3.20+ for standard C++23 support 
+cmake_minimum_required(VERSION 3.20)
+
 # CMake sets the project name and version, gets C++ ready, finds the compiler, and sets up project settings.
 project(AI-powerd-Unix-shell VERSION 0.1 LANGUAGES CXX)
 
@@ -21,7 +24,7 @@ qt_standard_project_setup()
 
 # This creates an executable called AI-powerd-Unix-shell using the gui.cpp.cpp file.
 qt_add_executable(AI-powerd-Unix-shell
-    gui.cpp
+    GUI.cpp
 )
 
 # This links the Qt6 Widgets library to your executable so you can use Qt's GUI features.

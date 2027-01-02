@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+dbb6667eb07302a98808ef93f838b045 AI-powerd-Unix-shell_autogen/timestamp
+a154cf564a61858a6f4ec69336f14f1e CMakeFiles/AI-powerd-Unix-shell_autogen
